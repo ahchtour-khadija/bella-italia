@@ -1,0 +1,179 @@
+
+    /* ===== DARK MODE FIXES ===== */
+    
+    /* Fix placeholder text in dark mode */
+    body.dark-mode .form-control::placeholder,
+    body.dark-mode textarea::placeholder {
+        color: #8a7f75 !important;
+        opacity: 1 !important;
+    }
+
+    /* Fix input text in dark mode */
+    body.dark-mode .form-control,
+    body.dark-mode .form-select,
+    body.dark-mode textarea {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+        border-color: var(--border) !important;
+    }
+
+    body.dark-mode .form-control:focus,
+    body.dark-mode .form-select:focus,
+    body.dark-mode textarea:focus {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+        border-color: var(--accent) !important;
+        box-shadow: 0 0 0 0.2rem rgba(210, 163, 95, 0.25) !important;
+    }
+
+    /* Fix input group text in dark mode */
+    body.dark-mode .input-group-text {
+        background-color: var(--surface-2) !important;
+        border-color: var(--border) !important;
+        color: var(--text) !important;
+    }
+
+    body.dark-mode .input-group .btn-outline-secondary {
+        background-color: var(--surface) !important;
+        border-color: var(--border) !important;
+        color: var(--text) !important;
+    }
+
+    body.dark-mode .input-group .btn-outline-secondary:hover {
+        background-color: var(--surface-2) !important;
+        border-color: var(--border) !important;
+    }
+
+    /* Fix form labels in dark mode */
+    body.dark-mode .form-label {
+        color: var(--text) !important;
+    }
+
+    /* Fix form check in dark mode */
+    body.dark-mode .form-check-input {
+        background-color: var(--surface-2) !important;
+        border-color: var(--border) !important;
+    }
+
+    body.dark-mode .form-check-input:checked {
+        background-color: var(--brand) !important;
+        border-color: var(--brand) !important;
+    }
+
+    body.dark-mode .form-check-label {
+        color: var(--text) !important;
+    }
+
+    /* Fix login card in dark mode */
+    body.dark-mode .login-card {
+        background: var(--surface) !important;
+        border-color: var(--border) !important;
+        color: var(--text) !important;
+    }
+
+    body.dark-mode .login-card .text-muted {
+        color: var(--muted) !important;
+    }
+
+    body.dark-mode .login-card .form-control {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+    }
+
+    /* Fix login icon in dark mode */
+    body.dark-mode .login-icon {
+        background: rgba(208, 138, 114, 0.15) !important;
+        color: var(--brand) !important;
+    }
+
+    /* Fix alert in dark mode */
+    body.dark-mode .alert-danger {
+        background-color: rgba(220, 53, 69, 0.2) !important;
+        border-color: #dc3545 !important;
+        color: #ea868f !important;
+    }
+
+    body.dark-mode .alert .btn-close {
+        filter: invert(1) grayscale(100%) brightness(200%);
+    }
+
+    /* Fix button in dark mode - centered text */
+    body.dark-mode .btn-brand {
+        background: var(--brand) !important;
+        border-color: var(--brand) !important;
+        color: #161311 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    body.dark-mode .btn-brand:hover {
+        background: var(--brand-hover) !important;
+        border-color: var(--brand-hover) !important;
+        color: #161311 !important;
+    }
+
+    /* ===== LIGHT MODE BUTTON CENTERING ===== */
+    .btn-brand {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    /* Login icon styling */
+    .login-icon {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(155, 61, 47, 0.1);
+        color: var(--brand);
+    }
+
+    /* Placeholder color in light mode */
+    .form-control::placeholder,
+    textarea::placeholder {
+        color: #a0988a !important;
+        opacity: 1 !important;
+    }
+
+    /* Input group */
+    .input-group-text {
+        background: var(--surface-2);
+        border-color: var(--border);
+        color: var(--text);
+    }
+
+    .input-group .btn-outline-secondary {
+        border-color: var(--border);
+        color: var(--text);
+    }
+
+    .input-group .btn-outline-secondary:hover {
+        background: var(--surface-2);
+    }
+
+    /* Card hover effect */
+    .login-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .login-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 48px rgba(47, 42, 36, 0.12) !important;
+    }
+
+    body.dark-mode .login-card:hover {
+        box-shadow: 0 20px 48px rgba(0, 0, 0, 0.4) !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 576px) {
+        .login-card {
+            padding: 1.5rem !important;
+        }
+    }

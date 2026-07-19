@@ -1,0 +1,32 @@
+   /* Custom purple badge for 'manage orders' permission */
+    .bg-purple {
+        background-color: #6f42c1 !important;
+        color: #fff !important;
+    }
+    
+    /* Dark mode support for purple badge */
+    body.dark-mode .bg-purple {
+        background-color: #8b5cf6 !important;
+        color: #fff !important;
+    }
+    
+    /* Stat card hover effect */
+    .stat-card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        cursor: default;
+        border-radius: var(--radius-lg);
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+    }
+    
+    /* Role icon container with brand color using RGB variable */
+    :root {
+        --brand-rgb: 155, 61, 47;
+    }
+    
+    body.dark-mode {
+        --brand-rgb: 111, 182, 155;
+    }

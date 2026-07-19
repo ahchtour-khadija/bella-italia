@@ -1,0 +1,171 @@
+
+    /* ===== DARK MODE FIXES FOR PLACEHOLDERS AND INPUTS ===== */
+    
+    /* Fix placeholder text in dark mode */
+    body.dark-mode .form-control::placeholder,
+    body.dark-mode textarea::placeholder {
+        color: #8a7f75 !important;
+        opacity: 1 !important;
+    }
+
+    /* Fix input text in dark mode */
+    body.dark-mode .form-control,
+    body.dark-mode .form-select,
+    body.dark-mode textarea {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+        border-color: var(--border) !important;
+    }
+
+    body.dark-mode .form-control:focus,
+    body.dark-mode .form-select:focus,
+    body.dark-mode textarea:focus {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+        border-color: var(--accent) !important;
+        box-shadow: 0 0 0 0.2rem rgba(210, 163, 95, 0.25) !important;
+    }
+
+    /* Fix input group buttons in dark mode */
+    body.dark-mode .input-group .btn-outline-secondary {
+        background-color: var(--surface) !important;
+        border-color: var(--border) !important;
+        color: #f3ece4 !important;
+    }
+
+    body.dark-mode .input-group .btn-outline-secondary:hover {
+        background-color: var(--surface-2) !important;
+        border-color: var(--border) !important;
+    }
+
+    body.dark-mode .input-group .btn-outline-secondary:active,
+    body.dark-mode .input-group .btn-outline-secondary:focus {
+        background-color: var(--surface-2) !important;
+        border-color: var(--brand) !important;
+        box-shadow: 0 0 0 0.2rem rgba(208, 138, 114, 0.25) !important;
+    }
+
+    /* Fix guest counter input in dark mode */
+    body.dark-mode #guests {
+        background-color: var(--surface) !important;
+        color: #f3ece4 !important;
+        border-color: var(--border) !important;
+    }
+
+    /* Fix alert in dark mode */
+    body.dark-mode .alert-success {
+        background-color: rgba(25, 135, 84, 0.2) !important;
+        border-color: #198754 !important;
+        color: #75b798 !important;
+    }
+
+    body.dark-mode .alert-success .btn-close {
+        filter: invert(1) grayscale(100%) brightness(200%);
+    }
+
+    /* Fix sidebar in dark mode */
+    body.dark-mode .info-sidebar {
+        background: var(--surface-2) !important;
+        color: var(--text) !important;
+    }
+
+    body.dark-mode .info-sidebar .text-muted {
+        color: var(--muted) !important;
+    }
+
+    body.dark-mode .info-sidebar hr {
+        border-color: var(--border) !important;
+    }
+
+    /* Fix buttons in dark mode - centered text */
+    body.dark-mode .btn-outline-brand {
+        color: var(--brand) !important;
+        border-color: var(--brand) !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 6px !important;
+    }
+
+    body.dark-mode .btn-outline-brand:hover {
+        background: var(--brand) !important;
+        color: #161311 !important;
+    }
+
+    body.dark-mode .btn-brand {
+        background: var(--brand) !important;
+        border-color: var(--brand) !important;
+        color: #161311 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    body.dark-mode .btn-brand:hover {
+        background: var(--brand-hover) !important;
+        border-color: var(--brand-hover) !important;
+        color: #161311 !important;
+    }
+
+    /* Guest buttons in dark mode */
+    body.dark-mode .guest-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    /* ===== LIGHT MODE BUTTON CENTERING ===== */
+    .btn-brand {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    .btn-outline-brand {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 6px !important;
+    }
+
+    .guest-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    /* Fix placeholder color in light mode too */
+    .form-control::placeholder,
+    textarea::placeholder {
+        color: #a0988a !important;
+        opacity: 1 !important;
+    }
+
+    /* Sidebar */
+    .info-sidebar {
+        background: var(--surface-2);
+    }
+
+    /* Date and time inputs */
+    input[type="date"]::-webkit-calendar-picker-indicator,
+    input[type="time"]::-webkit-calendar-picker-indicator {
+        filter: var(--picker-icon-filter, none);
+    }
+
+    body.dark-mode input[type="date"]::-webkit-calendar-picker-indicator,
+    body.dark-mode input[type="time"]::-webkit-calendar-picker-indicator {
+        filter: invert(1) brightness(2);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .btn-brand,
+        .btn-outline-brand {
+            width: 100%;
+        }
+        .d-flex.gap-2 {
+            flex-direction: column;
+        }
+    }
